@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T11:59:30Z",
+  "_captured_run_id": "r_019ebbb2455c79f38e58f6e8bb98b492",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 3 rows from source_0.",
+    "NOTE: Wrote dataset_59 (3 rows, 2 columns).",
+    "NOTE: Option OBS changed to 100."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

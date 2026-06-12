@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T11:59:30Z",
+  "_captured_run_id": "r_019ebbb28771702081c2c57cbd58189d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table t0 created.",
+    "NOTE: Table t59 created.",
+    "NOTE: Option OBS changed to 100."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

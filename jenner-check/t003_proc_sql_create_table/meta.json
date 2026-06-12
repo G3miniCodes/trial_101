@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_proc_sql_create_table",
+  "source_file": "proc_sql/proc_sql_0.sas",
+  "source_blob_sha": "93a36215e3dd44ac3c7865ccfbe7beb56c10bbc2",
+  "source_commit": "51ceb46632e3ee110b239afa21a896fa8d47862d",
+  "tier": "real_data",
+  "notes": "60 PROC SQL CREATE TABLE tN AS SELECT * FROM tableN. Mock tableN datasets supplied via autoexec."
+}

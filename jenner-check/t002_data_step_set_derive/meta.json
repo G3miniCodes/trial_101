@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_data_step_set_derive",
+  "source_file": "data_steps/data_steps_0.sas",
+  "source_blob_sha": "4249ff1fd4f75a54cf9906ed61cff38b6f558eb3",
+  "source_commit": "51ceb46632e3ee110b239afa21a896fa8d47862d",
+  "tier": "real_data",
+  "notes": "60 DATA steps: set source_N then value=N*2. Mock source_N datasets supplied via autoexec."
+}
