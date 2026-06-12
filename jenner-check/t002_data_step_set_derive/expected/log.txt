@@ -1,0 +1,904 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA source_0
+
+
+NOTE: Wrote source_0 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_1
+
+
+NOTE: Wrote source_1 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_2
+
+
+NOTE: Wrote source_2 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_3
+
+
+NOTE: Wrote source_3 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_4
+
+
+NOTE: Wrote source_4 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_5
+
+
+NOTE: Wrote source_5 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_6
+
+
+NOTE: Wrote source_6 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_7
+
+
+NOTE: Wrote source_7 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_8
+
+
+NOTE: Wrote source_8 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_9
+
+
+NOTE: Wrote source_9 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_10
+
+
+NOTE: Wrote source_10 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_11
+
+
+NOTE: Wrote source_11 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_12
+
+
+NOTE: Wrote source_12 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_13
+
+
+NOTE: Wrote source_13 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_14
+
+
+NOTE: Wrote source_14 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_15
+
+
+NOTE: Wrote source_15 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_16
+
+
+NOTE: Wrote source_16 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_17
+
+
+NOTE: Wrote source_17 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_18
+
+
+NOTE: Wrote source_18 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_19
+
+
+NOTE: Wrote source_19 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_20
+
+
+NOTE: Wrote source_20 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_21
+
+
+NOTE: Wrote source_21 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_22
+
+
+NOTE: Wrote source_22 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_23
+
+
+NOTE: Wrote source_23 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_24
+
+
+NOTE: Wrote source_24 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_25
+
+
+NOTE: Wrote source_25 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_26
+
+
+NOTE: Wrote source_26 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_27
+
+
+NOTE: Wrote source_27 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_28
+
+
+NOTE: Wrote source_28 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_29
+
+
+NOTE: Wrote source_29 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_30
+
+
+NOTE: Wrote source_30 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_31
+
+
+NOTE: Wrote source_31 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_32
+
+
+NOTE: Wrote source_32 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_33
+
+
+NOTE: Wrote source_33 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_34
+
+
+NOTE: Wrote source_34 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_35
+
+
+NOTE: Wrote source_35 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_36
+
+
+NOTE: Wrote source_36 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_37
+
+
+NOTE: Wrote source_37 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_38
+
+
+NOTE: Wrote source_38 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_39
+
+
+NOTE: Wrote source_39 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_40
+
+
+NOTE: Wrote source_40 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_41
+
+
+NOTE: Wrote source_41 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_42
+
+
+NOTE: Wrote source_42 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_43
+
+
+NOTE: Wrote source_43 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_44
+
+
+NOTE: Wrote source_44 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_45
+
+
+NOTE: Wrote source_45 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_46
+
+
+NOTE: Wrote source_46 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_47
+
+
+NOTE: Wrote source_47 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_48
+
+
+NOTE: Wrote source_48 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_49
+
+
+NOTE: Wrote source_49 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_50
+
+
+NOTE: Wrote source_50 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_51
+
+
+NOTE: Wrote source_51 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_52
+
+
+NOTE: Wrote source_52 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_53
+
+
+NOTE: Wrote source_53 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_54
+
+
+NOTE: Wrote source_54 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_55
+
+
+NOTE: Wrote source_55 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_56
+
+
+NOTE: Wrote source_56 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_57
+
+
+NOTE: Wrote source_57 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_58
+
+
+NOTE: Wrote source_58 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source_59
+
+
+NOTE: Wrote source_59 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_0
+
+
+NOTE: Read 3 rows from source_0.
+NOTE: Wrote dataset_0 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_1
+
+
+NOTE: Read 3 rows from source_1.
+NOTE: Wrote dataset_1 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_2
+
+
+NOTE: Read 3 rows from source_2.
+NOTE: Wrote dataset_2 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_3
+
+
+NOTE: Read 3 rows from source_3.
+NOTE: Wrote dataset_3 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_4
+
+
+NOTE: Read 3 rows from source_4.
+NOTE: Wrote dataset_4 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_5
+
+
+NOTE: Read 3 rows from source_5.
+NOTE: Wrote dataset_5 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_6
+
+
+NOTE: Read 3 rows from source_6.
+NOTE: Wrote dataset_6 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_7
+
+
+NOTE: Read 3 rows from source_7.
+NOTE: Wrote dataset_7 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_8
+
+
+NOTE: Read 3 rows from source_8.
+NOTE: Wrote dataset_8 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_9
+
+
+NOTE: Read 3 rows from source_9.
+NOTE: Wrote dataset_9 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_10
+
+
+NOTE: Read 3 rows from source_10.
+NOTE: Wrote dataset_10 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_11
+
+
+NOTE: Read 3 rows from source_11.
+NOTE: Wrote dataset_11 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_12
+
+
+NOTE: Read 3 rows from source_12.
+NOTE: Wrote dataset_12 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_13
+
+
+NOTE: Read 3 rows from source_13.
+NOTE: Wrote dataset_13 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_14
+
+
+NOTE: Read 3 rows from source_14.
+NOTE: Wrote dataset_14 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_15
+
+
+NOTE: Read 3 rows from source_15.
+NOTE: Wrote dataset_15 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_16
+
+
+NOTE: Read 3 rows from source_16.
+NOTE: Wrote dataset_16 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_17
+
+
+NOTE: Read 3 rows from source_17.
+NOTE: Wrote dataset_17 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_18
+
+
+NOTE: Read 3 rows from source_18.
+NOTE: Wrote dataset_18 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_19
+
+
+NOTE: Read 3 rows from source_19.
+NOTE: Wrote dataset_19 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_20
+
+
+NOTE: Read 3 rows from source_20.
+NOTE: Wrote dataset_20 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_21
+
+
+NOTE: Read 3 rows from source_21.
+NOTE: Wrote dataset_21 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_22
+
+
+NOTE: Read 3 rows from source_22.
+NOTE: Wrote dataset_22 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_23
+
+
+NOTE: Read 3 rows from source_23.
+NOTE: Wrote dataset_23 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_24
+
+
+NOTE: Read 3 rows from source_24.
+NOTE: Wrote dataset_24 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_25
+
+
+NOTE: Read 3 rows from source_25.
+NOTE: Wrote dataset_25 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_26
+
+
+NOTE: Read 3 rows from source_26.
+NOTE: Wrote dataset_26 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_27
+
+
+NOTE: Read 3 rows from source_27.
+NOTE: Wrote dataset_27 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_28
+
+
+NOTE: Read 3 rows from source_28.
+NOTE: Wrote dataset_28 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_29
+
+
+NOTE: Read 3 rows from source_29.
+NOTE: Wrote dataset_29 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_30
+
+
+NOTE: Read 3 rows from source_30.
+NOTE: Wrote dataset_30 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_31
+
+
+NOTE: Read 3 rows from source_31.
+NOTE: Wrote dataset_31 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_32
+
+
+NOTE: Read 3 rows from source_32.
+NOTE: Wrote dataset_32 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_33
+
+
+NOTE: Read 3 rows from source_33.
+NOTE: Wrote dataset_33 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_34
+
+
+NOTE: Read 3 rows from source_34.
+NOTE: Wrote dataset_34 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_35
+
+
+NOTE: Read 3 rows from source_35.
+NOTE: Wrote dataset_35 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_36
+
+
+NOTE: Read 3 rows from source_36.
+NOTE: Wrote dataset_36 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_37
+
+
+NOTE: Read 3 rows from source_37.
+NOTE: Wrote dataset_37 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_38
+
+
+NOTE: Read 3 rows from source_38.
+NOTE: Wrote dataset_38 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_39
+
+
+NOTE: Read 3 rows from source_39.
+NOTE: Wrote dataset_39 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_40
+
+
+NOTE: Read 3 rows from source_40.
+NOTE: Wrote dataset_40 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_41
+
+
+NOTE: Read 3 rows from source_41.
+NOTE: Wrote dataset_41 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_42
+
+
+NOTE: Read 3 rows from source_42.
+NOTE: Wrote dataset_42 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_43
+
+
+NOTE: Read 3 rows from source_43.
+NOTE: Wrote dataset_43 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_44
+
+
+NOTE: Read 3 rows from source_44.
+NOTE: Wrote dataset_44 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_45
+
+
+NOTE: Read 3 rows from source_45.
+NOTE: Wrote dataset_45 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_46
+
+
+NOTE: Read 3 rows from source_46.
+NOTE: Wrote dataset_46 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_47
+
+
+NOTE: Read 3 rows from source_47.
+NOTE: Wrote dataset_47 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_48
+
+
+NOTE: Read 3 rows from source_48.
+NOTE: Wrote dataset_48 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_49
+
+
+NOTE: Read 3 rows from source_49.
+NOTE: Wrote dataset_49 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_50
+
+
+NOTE: Read 3 rows from source_50.
+NOTE: Wrote dataset_50 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_51
+
+
+NOTE: Read 3 rows from source_51.
+NOTE: Wrote dataset_51 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_52
+
+
+NOTE: Read 3 rows from source_52.
+NOTE: Wrote dataset_52 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_53
+
+
+NOTE: Read 3 rows from source_53.
+NOTE: Wrote dataset_53 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_54
+
+
+NOTE: Read 3 rows from source_54.
+NOTE: Wrote dataset_54 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_55
+
+
+NOTE: Read 3 rows from source_55.
+NOTE: Wrote dataset_55 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_56
+
+
+NOTE: Read 3 rows from source_56.
+NOTE: Wrote dataset_56 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_57
+
+
+NOTE: Read 3 rows from source_57.
+NOTE: Wrote dataset_57 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_58
+
+
+NOTE: Read 3 rows from source_58.
+NOTE: Wrote dataset_58 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset_59
+
+
+NOTE: Read 3 rows from source_59.
+NOTE: Wrote dataset_59 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

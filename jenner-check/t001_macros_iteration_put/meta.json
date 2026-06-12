@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_macros_iteration_put",
+  "source_file": "macros/macros_0.sas",
+  "source_blob_sha": "e5dc2e598f9378a503a1787b6ed3b0d5dee692e4",
+  "source_commit": "51ceb46632e3ee110b239afa21a896fa8d47862d",
+  "tier": "real_data",
+  "notes": "60 self-contained %macro definitions each emitting %put Iteration N; runs as-is, no external data."
+}
